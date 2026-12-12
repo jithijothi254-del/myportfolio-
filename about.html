@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,7 +7,11 @@
 
     <meta name="description" content="Learn more about Vasanthi P, an IT student interested in web development.">
 
+    <meta name="keywords" content="Vasanthi P, About Me, IT Student, Web Development">
+
     <meta name="author" content="Vasanthi P">
+
+    <meta name="theme-color" content="#176b57">
 
     <title>About Me | Vasanthi P</title>
 
@@ -17,7 +20,9 @@
 
 <body>
 
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
 
     <header>
         <h1>About Me</h1>
@@ -27,60 +32,93 @@
             <a href="about.html" aria-current="page">About Me</a>
             <a href="contact.html">Contact</a>
         </nav>
+
+        <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Switch to dark mode">
+            Dark Mode
+        </button>
     </header>
 
     <main id="main-content">
 
-        <section aria-labelledby="about-heading">
-            <h2 id="about-heading">Who Am I?</h2>
+        <div class="content-grid">
 
-            <p>
-                Hello! My name is Vasanthi P.
-                I am a second-year B.Tech Information Technology
-                student at Saranathan College of Engineering, Trichy.
-            </p>
+            <section aria-labelledby="about-heading">
+                <h2 id="about-heading">Who Am I?</h2>
 
-            <p>
-                I am interested in technology, programming
-                and web development.
-                I enjoy learning new skills and creating websites.
-            </p>
-        </section>
+                <p>
+                    Hello! My name is Vasanthi P.
+                    I am a second-year B.Tech Information Technology
+                    student at Saranathan College of Engineering, Trichy.
+                </p>
 
-        <section aria-labelledby="education-heading">
-            <h2 id="education-heading">My Education</h2>
+                <p>
+                    I am interested in technology, programming
+                    and web development.
+                    I enjoy learning new skills and creating websites.
+                </p>
+            </section>
 
-            <p>B.Tech Information Technology</p>
-            <p>Second Year</p>
-            <p>Saranathan College of Engineering, Trichy</p>
-        </section>
+            <section aria-labelledby="education-heading">
+                <h2 id="education-heading">My Education</h2>
 
-        <section aria-labelledby="interest-heading">
-            <h2 id="interest-heading">My Interests</h2>
+                <p>B.Tech Information Technology</p>
+                <p>Second Year</p>
+                <p>Saranathan College of Engineering, Trichy</p>
+            </section>
 
-            <ul>
-                <li>Learning HTML</li>
-                <li>Learning CSS</li>
-                <li>Learning Java</li>
-                <li>Web Development</li>
-                <li>Learning New Technologies</li>
-            </ul>
-        </section>
+            <section aria-labelledby="interest-heading">
+                <h2 id="interest-heading">My Interests</h2>
 
-        <section aria-labelledby="goal-heading">
-            <h2 id="goal-heading">My Future Goal</h2>
+                <ul>
+                    <li>Learning HTML</li>
+                    <li>Learning CSS</li>
+                    <li>Learning Java</li>
+                    <li>Web Development</li>
+                    <li>Learning New Technologies</li>
+                </ul>
+            </section>
 
-            <p>
-                My goal is to become a skilled Web Developer
-                and create useful and attractive websites.
-            </p>
-        </section>
+            <section aria-labelledby="goal-heading">
+                <h2 id="goal-heading">My Future Goal</h2>
+
+                <p>
+                    My goal is to become a skilled Web Developer
+                    and create useful and attractive websites.
+                </p>
+            </section>
+
+        </div>
 
     </main>
 
     <footer>
         <p>Copyright 2026 Vasanthi P. All Rights Reserved.</p>
     </footer>
+
+    <script>
+        const themeButton = document.getElementById("theme-toggle");
+
+        themeButton.addEventListener("click", function () {
+
+            document.body.classList.toggle("dark-theme");
+
+            const isDark =
+                document.body.classList.contains("dark-theme");
+
+            themeButton.textContent =
+                isDark ? "Light Mode" : "Dark Mode";
+
+            themeButton.setAttribute(
+                "aria-label",
+                isDark ? "Switch to light mode" : "Switch to dark mode"
+            );
+
+        });
+    </script>
 
 </body>
 </html>
